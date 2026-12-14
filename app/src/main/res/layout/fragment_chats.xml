@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/color_background"
+    tools:context=".Fragmentos.FragmentChats">
+
+    <!-- Buscador -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/TILBuscarUsuario"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginTop="12dp"
+        app:boxBackgroundColor="@color/color_input_background"
+        app:boxBackgroundMode="filled"
+        app:boxCornerRadiusTopStart="16dp"
+        app:boxCornerRadiusTopEnd="16dp"
+        app:boxCornerRadiusBottomStart="16dp"
+        app:boxCornerRadiusBottomEnd="16dp"
+        app:boxStrokeWidth="0dp"
+        app:boxStrokeWidthFocused="0dp"
+        app:startIconDrawable="@android:drawable/ic_menu_search"
+        app:startIconTint="@color/color_text_secondary"
+        app:hintTextColor="@color/color_text_secondary">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/Et_buscar_usuario"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/Et_buscar_usuario"
+            android:inputType="textCapWords"
+            android:textColor="@color/color_text_primary"
+            android:textSize="15sp"
+            android:paddingVertical="12dp"/>
+
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- Lista de conversaciones -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/RV_usuarios"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/TILBuscarUsuario"
+        android:layout_marginTop="12dp"
+        android:clipToPadding="false"
+        android:paddingHorizontal="12dp"
+        android:paddingBottom="12dp"
+        tools:listitem="@layout/item_chat_izquierdo"/>
+
+    <!-- Mensaje cuando no existen usuarios -->
+    <TextView
+        android:id="@+id/tvSinUsuarios"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:layout_marginHorizontal="35dp"
+        android:gravity="center"
+        android:text="@string/tvSinUsuarios"
+        android:textAlignment="center"
+        android:textColor="@color/color_text_secondary"
+        android:textSize="16sp"
+        android:visibility="gone"/>
+
+</RelativeLayout>

@@ -1,0 +1,96 @@
+<resources>
+    <string name="app_name">App compra y venta</string>
+    <string name="Item_Inicio">Inicio</string>
+    <string name="Item_Chats">Chats</string>
+    <string name="Item_vender">Vender</string>
+    <string name="Item_Mis_Anuncios">Mis anuncios</string>
+    <string name="Item_Cuenta">Cuenta</string>
+
+    <string name="TituloRL">Titulo</string>
+
+    <string name="Ingresar_email">Ingresar con email</string>
+    <string name="Ingresar_google">Ingresar con google</string>
+
+    <string name="Txt_login">Login de usuario</string>
+    <string name="Et_email">Email</string>
+    <string name="Et_password">Password</string>
+    <string name="Btn_ingresar">Ingresar</string>
+    <string name="Txt_no_cuenta">¿No tienes una cuenta?</string>
+    <string name="Txt_registrarme">REGISTRARME</string>
+
+    <string name="Txt_registro">Registro de usuario</string>
+    <string name="Et_r_password">Repetir contraseña</string>
+    <string name="Btn_registrar">Registrar</string>
+
+
+    <string name="default_web_client_id">885952723811-pd313jm7ubqh358geeictelgqmh8f90i.apps.googleusercontent.com</string>
+
+    <string name="Txt_perfil">perfil de usuario</string>
+    <string name="Txt_informacion">Información: </string>
+    <string name="Txt_nombres">Nombres: </string>
+    <string name="Tv_nombres">Nombres completos</string>
+    <string name="Txt_email">Email: </string>
+    <string name="Tv_email">email@dominio.com</string>
+    <string name="Txt_nacimiento">Fecha de nac: </string>
+    <string name="Tv_nacimiento">DD/MM/AAAA</string>
+    <string name="Txt_miembro">Miembro desde: </string>
+    <string name="Tv_miembro">DD/MM/AAAA</string>
+    <string name="Txt_telefono">Teléfono: </string>
+    <string name="Tv_telefono">0123456789</string>
+    <string name="Txt_estado_cuenta">Estado de cuenta:</string>
+    <string name="Tv_estado_cuenta">estado cuenta</string>
+
+    <string name="TxtOpciones">Opciones</string>
+
+    <string name="Btn_editar_perfil">Editar perfil</string>
+    <string name="Txt_editar_perfil">Editar perfil</string>
+    <string name="Et_nombres">Nombres completos</string>
+    <string name="Et_f_nac">Fecha de nac.</string>
+    <string name="Cod_tef"> +00 </string>
+    <string name="Et_telefono">Teléfono</string>
+    <string name="Btn_actualizar">Actualizar</string>
+
+    <!-- Crear anuncio -->
+    <string name="Et_marca">Marca</string>
+    <string name="Categoria">Categoria</string>
+    <string name="Condicion">Condición</string>
+    <string name="Locacion">Locación</string>
+    <string name="Et_precio">Precio</string>
+    <string name="Et_titulo">Título</string>
+    <string name="Et_descripcion">Descripción</string>
+    <string name="Btn_crear_anuncio">Crear anuncio</string>
+
+    <string name="Btn_cerrar_sesion">Cerrar sesión</string>
+
+    <!-- Icono del usuario en chats -->
+    <string name="item_uid">Uid</string>
+    <string name="item_nombre">Nombre</string>
+    <string name="item_email">Email</string>
+    <string name="tvSinUsuarios">No hay más usuarios</string>
+
+    <string name="Et_buscar_usuario">Buscar usuario</string>
+
+    <!--chat-->
+    <string name="Txt_nombre_usuario">Nombres</string>
+    <string name="Et_mensaje_chat">Escriba algo</string>
+    <string name="Tv_tiempo_mensaje">dd/MM/yyyy hh:mm</string>
+
+    <!-- Mis anuncios -->
+    <string name="tv_sin_anuncios">Todavía no has publicado ningún anuncio.</string>
+    <string name="tv_precio_anuncio">Precio</string>
+    <string name="tv_marca_anuncio">Marca: %1$s</string>
+    <string name="tv_categoria_anuncio">Categoría: %1$s</string>
+    <string name="tv_condicion_anuncio">Condición: %1$s</string>
+    <string name="tv_fecha_anuncio">Publicado: %1$s</string>
+    <string name="img_anuncio_descripcion">Imagen del anuncio</string>
+    <string name="error_cargar_anuncios">Error al cargar anuncios: %1$s</string>
+
+    <!-- Mensajes de voz -->
+    <string name="tv_mensaje_audio">Mensaje de voz</string>
+    <string name="cd_grabar_audio">Grabar mensaje de voz</string>
+    <string name="cd_detener_grabacion">Detener grabación</string>
+    <string name="cd_reproducir_audio">Reproducir mensaje de voz</string>
+
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>
